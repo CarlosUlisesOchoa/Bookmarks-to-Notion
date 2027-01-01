@@ -49,7 +49,7 @@ Generated page content (includes direct link, title, and description enriched wi
 
 In order to run this script, you will need:
 
-- Python 3.8 or higher
+- Python 3.10 or higher
 - A Notion account
 - An OpenAI account
 - The bookmarks file you want to import into Notion (compatible with any text format: *.txt, *.html, etc)
